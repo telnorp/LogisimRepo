@@ -1,0 +1,23 @@
+# Logisim Evolution project backups
+*.backup
+*.bak
+*.autosave
+
+# Logisim Evolution build artifacts (if any)
+*.class
+*.log
+
+# Editor / temporary files
+*~
+*.swp
+*.swo
+
+# KDE / Linux desktop files
+.DS_Store
+Thumbs.db
+.directory
+*.part
+*.lock
+
+# Java cache (if running Logisim from IDE or JAR)
+*.jar.cache
