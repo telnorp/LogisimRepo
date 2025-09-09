@@ -68,6 +68,7 @@
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
     </comp>
+    <comp lib="1" loc="(230,40)" name="AND Gate"/>
     <comp lib="1" loc="(330,170)" name="AND Gate"/>
     <comp lib="4" loc="(140,100)" name="D Flip-Flop">
       <a name="appearance" val="logisim_evolution"/>
